@@ -1,0 +1,64 @@
+Import Java.Util.Scanner;
+Public class Questão1 {
+    Public static void main (string [] args) {
+       Scanner dTeclado=new Scanner (System.in);
+       Double nota 1,nota2,nota3,nota4,nota5,nota6,nota7,nota8,B1,B2,B3,B4,S1,S2,NF;
+       System.out.println ("digite nota 1");
+       Nota 1=dTeclado.nextDouble ();
+       System.out.println ("digite nota 2");
+       Nota 2=dTeclado.nextDouble ();
+       System.out.println ("digite nota 3");
+       Nota 3=dTeclado.nextDouble ();
+       System.out.prontln ("digite nota 4");
+       Nota 4=dTeclado.nextDouble ();
+       System.out.println ("digite nota 5");
+       Nota 5=dTeclado.nextDouble ();
+       System.out.println ("digite nota 6");
+       Nota 6=dTeclado.nextDouble ();
+       System.out.println ("digite nota 7");
+       Nota 7=dTeclado.nextDouble ();
+       System.out.println ("digite nota 8");
+       B1=(nota1 + nota2)/2;
+       B2=(nota3 + nota4)/2;
+       B3=(nota5 + nota6)/2;
+       B4=(nota7 + nota8)/2;
+       S1=(nota1 + nota2)/2;
+       S2=(nota3 + nota4)/2;
+       NF=(nota1 + nota2)/2;
+System.out.println ("Bimestre1:" + B1);
+System.out.println ("Bimestre2:" + B2);
+System.out.println ("Semestre1:" + S1);
+System.out.println ("Bimestre3:" + B3);
+System.out.println ("Bimestre4:" + B4);
+System.out.println ("Semestre2:" + S2);
+System.out.println ("Nota Final:") +NF;
+
+
+}
+}
+ 
+
+       
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       

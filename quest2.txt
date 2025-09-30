@@ -1,0 +1,19 @@
+import java.util.Scanner;
+
+public class Questão2 {
+    public static void main(String[] args) {
+        Scanner scanner dTeclado= new Scanner(System.in);
+        Double nota1,nota2,nota3;
+        System.out.print("Digite a temperatura em graus Celsius: ");
+        nota1= scanner.nextDouble();
+        nota2= (nota1 * 9 / 5) + 32;
+        nota3 = nota1 + 273.15;
+        System.out.printf("Temperatura em Celsius: %.2f °F\n", nota1);
+        System.out.printf("Temperatura em Fahrenheit: %.2f °F\n", nota2);
+        System.out.printf("Temperatura em Kelvin: %.2f K\n",nota3);
+       }
+       }
+
+ 
+
+
